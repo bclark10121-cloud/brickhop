@@ -1,9 +1,10 @@
 # Brickhop: backlog
 
-Updated 2026-11-20. BC decides the order.
+Updated 2026-12-24. BC decides the order.
 
 ## Done
 
+- 0.6.0 Feel (2026-12-24): a solid box as tall as the hero, a stick that walks and runs, a late stomp press that still bounces high, ledge help and gentle air braking. Jump, fall, skid and cheer poses, squash and stretch, dust, landing and skid sounds, blocks that nudge and coins that pop out. A pole slide, a cheer and a results card at the flag. Landscape only with a turn card, the Android back button and kit 1.33.0. Fixed an old fault: a hero facing left and foes facing right were drawn too far right. MOVE and JUICE checks and a browser flag test added.
 - 0.5.1 Kit movement (2026-11-20): run, jump and fall now come from the shared kit block K1 (kit 1.19.0), with the 0.5.0 numbers as this game's tuning. Same feel: a bot run through 1-1 matched 0.5.0 on every step. No 60 frame cap (kit 1.17.1).
 - 0.5.0 Floating stick and jump feel (2026-11-20): a touch stick that appears under the thumb on the left half replaces the left, right and Down buttons. Movement fixes from a three-agent review: a camera with no smoothing or swing, corner correction, hidden blocks push the hero down, jump height blends from walk to run, foes drawn smoothly, the landing pose lines up, shake only on a hit. Jump retune: a crisp release, no float at the top, a heavier fall, stomp bounces work like a jump, air speed kept. Full screen by default in the browser (kit 1.17.0). TOUCH and LAND checks added.
 - 0.4.2 Higher jumps at 120 frames a second (2026-11-19): the game steps 120 times a second, gravity eases through the top of the jump, jumps go about 4.5 blocks high (5.3 with a running start), a frame rate readout in Tester tools. First game on the new standard G6.20.
@@ -15,7 +16,11 @@ Updated 2026-11-20. BC decides the order.
 
 ## Now
 
-1. BC's check of 0.5.1 on his phone: the floating stick, the jump and landings, the camera. 0.5.1 should feel the same as 0.5.0.
+- Due by the studio rollout table and not built yet: score and best, percent found and stars per level, daily goals and a player level (G4.17 to G4.20).
+- Found in the 0.6.0 review: a second controller moves the hero but its A, X and D-pad do nothing. The text at the top of the screen does not yet move clear of a camera notch (E5.3). The music credits need a Credits screen in the game. The skid pose is very short.
+- After 0.6.0, ideas from the same review (BC picks): a ground pound that breaks bricks, level 1-2 with gaps that need a running jump, something to spend coins on and a camera that sees as far going left as going right.
+
+1. BC's check of 0.6.0 on his phone: the light and full push, the air braking, the late stomp, the flag and the two new sounds.
 2. BC picks the next release from the ideas below.
 
 ## Asked for by BC, not built yet
@@ -25,7 +30,7 @@ Updated 2026-11-20. BC decides the order.
 
 1. More foes: a shell foe that slides, a hopping foe, a piranha-style pipe plant (all original).
 2. Coins dropped by a hit bounce out and can be picked back up.
-3. Score and best (G4.17, kit `score.gd`): due at a coming release per the studio rollout table.
+3. Score and best: see the rollout line under Now.
 4. Level 1-2 to 1-4 and a castle level, once BC says the jumping feels right (G4.13).
 5. LDtk level editor for levels (studio backlog).
 
